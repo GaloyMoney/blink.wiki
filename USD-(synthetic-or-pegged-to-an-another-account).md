@@ -10,4 +10,5 @@ A good way to understand how this is supposed to work is to look at the [associa
 When the currency is BTC, there is not much to do, BTC is the native currency of our banking application. When the currency is USD, then there is a need to get USD somewhere. It can either being created synthetically, or being bought/sell from an exchange.
 
 For synthetic contract, this is a good starting point: https://github.com/GaloyMoney/galoy/tree/main/src/dealer
+
 For pegging to another system (typically banking system): TBD.
