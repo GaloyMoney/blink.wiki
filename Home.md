@@ -1,1 +1,1 @@
-Welcome to the galoy wiki!
+This wiki shows the big elements on the roadmap that are being developed in the next 3-9 months. Use the side bar to see the different items.
