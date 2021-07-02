@@ -1,6 +1,6 @@
 Probably, in this order:
 
-1. stable graphql api:
+1. well designed graphql api:
 - need to improve the graph. 
 (nicolas:) this is my first graphql project and I have not followed the best practice. better to refactor early to have a clean api before we push for merchant adoption. [book to read for more context](https://book.productionreadygraphql.com/)
 
